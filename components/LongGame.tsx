@@ -1,5 +1,4 @@
 import React from 'react';
-import { motion } from 'framer-motion';
 import { LONG_GAME } from '../constants';
 import { Telescope, Infinity } from 'lucide-react';
 
@@ -10,13 +9,7 @@ const LongGame: React.FC = () => {
             <div className="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-stone-900 to-transparent opacity-30" />
 
             <div className="max-w-4xl mx-auto px-6 relative z-10">
-                <motion.div
-                    initial={{ opacity: 0, scale: 0.95 }}
-                    whileInView={{ opacity: 1, scale: 1 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.8 }}
-                    className="text-center"
-                >
+                <div className="text-center">
                     <div className="inline-flex items-center gap-2 text-brand-500 mb-6 mx-auto">
                         <Telescope size={20} />
                         <span className="font-mono text-sm tracking-widest uppercase">{LONG_GAME.subtitle}</span>
@@ -37,7 +30,7 @@ const LongGame: React.FC = () => {
                     <div className="mt-12 flex justify-center">
                         <Infinity className="text-stone-800" size={64} strokeWidth={1} />
                     </div>
-                </motion.div>
+                </div>
             </div>
         </section>
     );

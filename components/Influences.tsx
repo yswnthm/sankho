@@ -1,5 +1,4 @@
 import React from 'react';
-import { motion } from 'framer-motion';
 import { INFLUENCES } from '../constants';
 import { Book, Film, User, Hash } from 'lucide-react';
 
@@ -16,25 +15,15 @@ const Influences: React.FC = () => {
     return (
         <section className="py-24 bg-stone-900">
             <div className="max-w-6xl mx-auto px-6">
-                <motion.div
-                    initial={{ opacity: 0, y: 20 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    className="text-center mb-16"
-                >
+                <div className="text-center mb-16">
                     <h2 className="text-3xl md:text-4xl font-serif font-bold text-white mb-4">Creative Influences</h2>
                     <p className="text-stone-400">The giants whose shoulders I stand on.</p>
-                </motion.div>
+                </div>
 
                 <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {INFLUENCES.map((influence, idx) => (
-                        <motion.div
+                        <div
                             key={idx}
-                            initial={{ opacity: 0, y: 20 }}
-                            whileInView={{ opacity: 1, y: 0 }}
-                            viewport={{ once: true }}
-                            transition={{ delay: idx * 0.1 }}
-                            whileHover={{ y: -5 }}
                             className="bg-stone-800 p-6 rounded-xl border border-stone-700/50 hover:border-brand-500/30 transition-all group"
                         >
                             <div className="flex items-center gap-2 mb-4">
@@ -50,7 +39,7 @@ const Influences: React.FC = () => {
                             <p className="text-stone-300 text-sm leading-relaxed border-t border-stone-700 pt-4">
                                 "{influence.insight}"
                             </p>
-                        </motion.div>
+                        </div>
                     ))}
                 </div>
             </div>

@@ -27,8 +27,8 @@ function App() {
         <Analytics />
         <HardLessons />
         <Advice />
-        <Tools />
         <LongGame />
+        <Tools />
       </main>
       <Footer />
       <AIChat />

@@ -137,6 +137,7 @@ const AIChat: React.FC = () => {
                 <button 
                   onClick={handleSend}
                   disabled={loading || !input.trim()}
+                  aria-label="Send message"
                   className="text-brand-500 hover:text-brand-400 disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   <Send size={18} />

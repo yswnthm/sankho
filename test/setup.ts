@@ -15,3 +15,6 @@ class ResizeObserver {
   disconnect() {}
 }
 global.ResizeObserver = ResizeObserver as any;
+
+// Mock scrollIntoView
+window.HTMLElement.prototype.scrollIntoView = function() {};

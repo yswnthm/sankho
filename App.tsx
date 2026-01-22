@@ -2,11 +2,17 @@ import React, { Suspense } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
-import Themes from './components/Themes';
 import Analytics from './components/Analytics';
 import Tools from './components/Tools';
 import AIChat from './components/AIChat';
 import Footer from './components/Footer';
+
+import OriginStory from './components/OriginStory';
+import BehindVideo from './components/BehindVideo';
+import Influences from './components/Influences';
+import LongGame from './components/LongGame';
+import HardLessons from './components/HardLessons';
+import Advice from './components/Advice';
 
 function App() {
   return (
@@ -14,10 +20,15 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <OriginStory />
         <About />
-        <Themes />
+        <BehindVideo />
+        <Influences />
         <Analytics />
+        <HardLessons />
+        <Advice />
         <Tools />
+        <LongGame />
       </main>
       <Footer />
       <AIChat />

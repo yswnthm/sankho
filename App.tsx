@@ -21,7 +21,6 @@ function App() {
       <main>
         <Hero />
         <OriginStory />
-        <About />
         <BehindVideo />
         <Influences />
         <Analytics />

@@ -7,21 +7,21 @@ const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-6 text-center">
         <h2 className="text-2xl font-serif font-bold text-white mb-6">Sankho Kun</h2>
         <p className="text-stone-400 max-w-lg mx-auto mb-10 text-sm leading-relaxed">
-          Challenging audiences to think, feel, and act differently in their own lives. 
+          Challenging audiences to think, feel, and act differently in their own lives.
           Building a generation of intentional designers of life.
         </p>
 
         <div className="flex justify-center gap-8 mb-12">
-          <a href="#" className="text-stone-400 hover:text-brand-500 transition-colors transform hover:scale-110">
+          <a href="http://www.youtube.com/@Sankhokun" target="_blank" rel="noopener noreferrer" className="text-stone-400 hover:text-brand-500 transition-colors transform hover:scale-110">
             <Youtube size={24} />
           </a>
-          <a href="#" className="text-stone-400 hover:text-rose-500 transition-colors transform hover:scale-110">
+          <a href="https://www.instagram.com/sankhokun/?hl=en" target="_blank" rel="noopener noreferrer" className="text-stone-400 hover:text-rose-500 transition-colors transform hover:scale-110">
             <Instagram size={24} />
           </a>
-          <a href="#" className="text-stone-400 hover:text-sky-500 transition-colors transform hover:scale-110">
+          <a href="http://www.youtube.com/@Sankhokun" target="_blank" rel="noopener noreferrer" className="text-stone-400 hover:text-sky-500 transition-colors transform hover:scale-110">
             <Twitter size={24} />
           </a>
-          <a href="#" className="text-stone-400 hover:text-white transition-colors transform hover:scale-110">
+          <a href="http://www.youtube.com/@Sankhokun" target="_blank" rel="noopener noreferrer" className="text-stone-400 hover:text-white transition-colors transform hover:scale-110">
             <Mail size={24} />
           </a>
         </div>

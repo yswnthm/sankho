@@ -15,7 +15,7 @@ const Hero: React.FC = () => {
       <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
         <div>
           <span className="inline-block py-1 px-3 rounded-full bg-stone-900/50 border border-stone-800 text-brand-400 text-xs tracking-[0.2em] uppercase mb-6 backdrop-blur-sm">
-            Portfolio 2024
+            Portfolio 2026
           </span>
         </div>
 

@@ -1,18 +1,18 @@
-import React, { Suspense } from 'react';
-import Navbar from './components/Navbar';
-import Hero from './components/Hero';
-import About from './components/About';
-import Analytics from './components/Analytics';
-import Tools from './components/Tools';
-import AIChat from './components/AIChat';
-import Footer from './components/Footer';
+import React, { Suspense } from "react";
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import About from "./components/About";
+import Analytics from "./components/Analytics";
+import Tools from "./components/Tools";
+import AIChat from "./components/AIChat";
+import Footer from "./components/Footer";
 
-import OriginStory from './components/OriginStory';
-import BehindVideo from './components/BehindVideo';
-import Influences from './components/Influences';
-import LongGame from './components/LongGame';
-import HardLessons from './components/HardLessons';
-import Advice from './components/Advice';
+import OriginStory from "./components/OriginStory";
+import BehindVideo from "./components/BehindVideo";
+import Influences from "./components/Influences";
+import LongGame from "./components/LongGame";
+import HardLessons from "./components/HardLessons";
+import Advice from "./components/Advice";
 
 function App() {
   return (
@@ -22,10 +22,8 @@ function App() {
         <Hero />
         <OriginStory />
         <BehindVideo />
-        <Influences />
-        <Analytics />
         <HardLessons />
-        <Advice />
+        <Analytics />
         <LongGame />
         <Tools />
       </main>

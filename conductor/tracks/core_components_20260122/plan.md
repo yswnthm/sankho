@@ -16,9 +16,9 @@ Focus on establishing the visual identity and refining the basic content compone
 ## Phase 2: AI Chat & Interactivity
 Integrate the "Digital Twin" AI chat and organic transitions.
 
-- [ ] Task: Integrate Gemini Service with AIChat
-    - [ ] Write tests for Gemini service interaction and error handling
-    - [ ] Connect `AIChat.tsx` to `@google/genai` via `geminiService.ts`
+- [x] Task: Integrate Gemini Service with AIChat 01a1a30
+    - [x] Write tests for Gemini service interaction and error handling
+    - [x] Connect `AIChat.tsx` to `@google/genai` via `geminiService.ts`
 - [ ] Task: Implement AI Persona & Chat UX
     - [ ] Write tests for chat message flow and persona-driven responses
     - [ ] Refine chat UI with fluid transitions and snappy feedback

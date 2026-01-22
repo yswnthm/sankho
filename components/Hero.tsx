@@ -37,7 +37,7 @@ const Hero: React.FC = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4, ease: "easeOut" }}
-          className="text-xl md:text-2xl text-stone-400 font-light mb-8 max-w-2xl mx-auto leading-relaxed"
+          className="text-xl md:text-2xl text-stone-300 font-light mb-8 max-w-2xl mx-auto leading-relaxed"
         >
           {HERO_TEXT.subtitle}
         </motion.p>

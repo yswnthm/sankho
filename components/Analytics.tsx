@@ -43,14 +43,20 @@ const Analytics: React.FC = () => {
               By logging focus hours and creative output, I've optimized my workflow to balance academic pressure with creative entrepreneurial endeavors.
             </p>
             <div className="grid grid-cols-2 gap-4">
-              <div className="p-4 bg-stone-900 rounded-lg border-l-2 border-emerald-500">
+              <motion.div 
+                whileHover={{ scale: 1.05 }}
+                className="p-4 bg-stone-900 rounded-lg border-l-2 border-emerald-500 cursor-default"
+              >
                 <span className="block text-2xl font-bold text-white">14+</span>
                 <span className="text-stone-400 text-sm">Peak Daily Study Hours</span>
-              </div>
-              <div className="p-4 bg-stone-900 rounded-lg border-l-2 border-brand-500">
+              </motion.div>
+              <motion.div 
+                whileHover={{ scale: 1.05 }}
+                className="p-4 bg-stone-900 rounded-lg border-l-2 border-brand-500 cursor-default"
+              >
                 <span className="block text-2xl font-bold text-white">100k+</span>
                 <span className="text-stone-400 text-sm">Community Strong</span>
-              </div>
+              </motion.div>
             </div>
           </motion.div>
 

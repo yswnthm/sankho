@@ -38,18 +38,18 @@ const Analytics: React.FC = () => {
              transition={{ duration: 0.6 }}
           >
             <h2 className="text-3xl font-serif font-bold text-white mb-6">The Consistency Compounding</h2>
-            <p className="text-stone-400 mb-6 leading-relaxed">
+            <p className="text-stone-300 mb-6 leading-relaxed">
               Success isn't an overnight phenomenon; it's the result of rigorous tracking and incremental improvement. 
               By logging focus hours and creative output, I've optimized my workflow to balance academic pressure with creative entrepreneurial endeavors.
             </p>
             <div className="grid grid-cols-2 gap-4">
               <div className="p-4 bg-stone-900 rounded-lg border-l-2 border-emerald-500">
                 <span className="block text-2xl font-bold text-white">14+</span>
-                <span className="text-stone-500 text-sm">Peak Daily Study Hours</span>
+                <span className="text-stone-400 text-sm">Peak Daily Study Hours</span>
               </div>
               <div className="p-4 bg-stone-900 rounded-lg border-l-2 border-brand-500">
                 <span className="block text-2xl font-bold text-white">100k+</span>
-                <span className="text-stone-500 text-sm">Community Strong</span>
+                <span className="text-stone-400 text-sm">Community Strong</span>
               </div>
             </div>
           </motion.div>
@@ -61,7 +61,7 @@ const Analytics: React.FC = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
           >
-            <h3 className="text-sm font-medium text-stone-500 mb-4 uppercase tracking-wider">Deep Work Hours (Monthly)</h3>
+            <h3 className="text-sm font-medium text-stone-400 mb-4 uppercase tracking-wider">Deep Work Hours (Monthly)</h3>
             <ResponsiveContainer width="100%" height="100%">
               <AreaChart data={DATA}>
                 <defs>

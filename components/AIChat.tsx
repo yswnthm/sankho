@@ -96,8 +96,11 @@ const AIChat: React.FC = () => {
             {/* Messages */}
             <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-stone-900/50">
               {messages.map((msg, idx) => (
-                <div 
+                <motion.div 
                   key={idx} 
+                  initial={{ opacity: 0, y: 10, scale: 0.95 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  transition={{ duration: 0.2 }}
                   className={`flex ${msg.role === 'user' ? 'justify-end' : 'justify-start'}`}
                 >
                   <div 
@@ -109,15 +112,19 @@ const AIChat: React.FC = () => {
                   >
                     {msg.text}
                   </div>
-                </div>
+                </motion.div>
               ))}
               {loading && (
-                <div className="flex justify-start">
+                <motion.div 
+                  initial={{ opacity: 0, y: 10 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  className="flex justify-start"
+                >
                    <div className="bg-stone-800 text-stone-400 rounded-2xl rounded-bl-none p-3 flex items-center gap-2">
                       <Loader2 size={14} className="animate-spin" />
                       <span className="text-xs">Thinking...</span>
                    </div>
-                </div>
+                </motion.div>
               )}
               <div ref={messagesEndRef} />
             </div>
@@ -128,6 +135,7 @@ const AIChat: React.FC = () => {
                 <input
                   type="text"
                   value={input}
+                  autoFocus
                   onChange={(e) => setInput(e.target.value)}
                   onKeyDown={handleKeyDown}
                   placeholder="Ask about my productivity..."

@@ -1,0 +1,36 @@
+# Implementation Plan - Finalize Core Components & AI Chat
+
+## Phase 1: Foundation & Core Styling
+Focus on establishing the visual identity and refining the basic content components.
+
+- [ ] Task: Set up testing environment for React components (Vitest/React Testing Library)
+    - [ ] Configure test runner and base utilities
+- [ ] Task: Refine About Section
+    - [ ] Write tests for About component rendering and animations
+    - [ ] Implement bold, authentic content and Framer Motion animations
+- [ ] Task: Standardize Themes & Tools Sections
+    - [ ] Write tests for Themes and Tools display logic
+    - [ ] Apply minimalist, high-contrast styling
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Foundation & Core Styling' (Protocol in workflow.md)
+
+## Phase 2: AI Chat & Interactivity
+Integrate the "Digital Twin" AI chat and organic transitions.
+
+- [ ] Task: Integrate Gemini Service with AIChat
+    - [ ] Write tests for Gemini service interaction and error handling
+    - [ ] Connect `AIChat.tsx` to `@google/genai` via `geminiService.ts`
+- [ ] Task: Implement AI Persona & Chat UX
+    - [ ] Write tests for chat message flow and persona-driven responses
+    - [ ] Refine chat UI with fluid transitions and snappy feedback
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: AI Chat & Interactivity' (Protocol in workflow.md)
+
+## Phase 3: Analytics & Final Polish
+Add data visualizations and ensure cross-device perfection.
+
+- [ ] Task: Implement Analytics Section with Recharts
+    - [ ] Write tests for data processing and chart rendering
+    - [ ] Create creative data visualizations for skills/interests
+- [ ] Task: Mobile Optimization & Visual Audit
+    - [ ] Write tests for responsive breakpoints and touch interactions
+    - [ ] Perform a final sweep for "surprising and delightful" micro-interactions
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Analytics & Final Polish' (Protocol in workflow.md)
